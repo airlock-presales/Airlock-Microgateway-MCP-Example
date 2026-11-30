@@ -1,0 +1,5 @@
+spec:
+  features:
+    # MCP: verified-TLS external GitHub backend and MCP inspection filter.
+    externalNameServicesAllowed: true
+    envoyExtensionPolicyEnabled: true

@@ -1,0 +1,6 @@
+/.local/
+/github_pat.txt
+**/__pycache__/
+*.pyc
+.dockerconfigjson
+*license*.txt
